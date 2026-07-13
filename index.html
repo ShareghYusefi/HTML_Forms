@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML Forms</title>
+  </head>
+  <body>
+    <h1>HTML Forms</h1>
+    <!-- Forms: form, label, input, button -->
+    <!-- for & id attributes work together to allow input field click focus -->
+    <!-- type attribute specifies the type of input a user can provide -->
+    <form action="process_form.php">
+      <label for="firstname">Firstname</label>
+      <input id="firstname" type="text" name="firstname" />
+      <br />
+      <br />
+      <label for="lastname">Lastname</label>
+      <input id="lastname" type="text" name="lastname" />
+      <br /><br />
+      <label for="age">Age</label>
+      <!-- Radio buttons are used when we have a known number of options to select from -->
+      <!-- name attribute could be used to allow one selection, and it is used to define a key to associate the input data to -->
+
+      <input id="age" type="number" name="age" />
+      <h4>What is your shirt size?</h4>
+      <input type="radio" id="small" name="size" value="small" /><label
+        for="small"
+        >Small</label
+      >
+      <input type="radio" id="medium" name="size" value="medium" /><label
+        for="medium"
+        >Medium</label
+      >
+      <input type="radio" id="large" name="size" value="large" /><label
+        for="large"
+        >Large</label
+      >
+      <h4>What is your favorite color?</h4>
+      <!-- Select & option tags are used to create a drownlown list when we have large number of items -->
+      <select name="favorate_color" id="favorate_color">
+        <option value="">None</option>
+        <option value="red">Red</option>
+        <option value="green">Green</option>
+        <option value="blue">Blue</option>
+      </select>
+
+      <!-- Checkboces allow multiple options -->
+      <h4>What services are your interest in?</h4>
+      <input
+        type="checkbox"
+        name="marketing"
+        id="marketing"
+        value="marketing"
+      /><label for="marketing">Marketing</label>
+      <input
+        type="checkbox"
+        name="development"
+        id="development"
+        value="development"
+      /><label for="development">Development</label>
+      <input type="checkbox" name="design" id="design" value="design" /><label
+        for="design"
+        >Design</label
+      >
+      <br /><br />
+      <!-- two ways to submit a form -->
+      <!-- <button type="submit">Submit</button> -->
+      <input type="submit" value="Submit" />
+    </form>
+  </body>
+</html>
